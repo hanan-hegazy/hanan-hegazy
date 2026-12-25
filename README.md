@@ -1,40 +1,55 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=200&section=header&text=Hanan%20Hegazy&fontSize=55&fontColor=ffffff&animation=fadeIn" width="100%" alt="header" />
+<img src="./banner.svg" width="100%" alt="Hanan Hegazy, from web pages to mobile apps" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=800&color=E75480&center=true&vCenter=true&width=600&lines=Front-End+Developer+%F0%9F%92%BB;I+turn+ideas+into+web+pages+%E2%9C%A8;HTML+%7C+CSS+%7C+JavaScript+%7C+Bootstrap;Always+learning+%F0%9F%9A%80" alt="typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=900&color=FF6EC4&center=true&vCenter=true&width=600&lines=Mobile+Development+Learner+%F0%9F%93%B1;Front-End+background+%F0%9F%92%BB;One+screen+at+a+time+%E2%9C%A8" alt="typing animation" />
 
 </div>
 
-## 👩‍💻 About Me
+## ⚡ About Me
 
-```js
-const me = {
-  name: "Hanan Hegazy",
-  role: "Front-End Developer",
-  stack: ["HTML", "CSS", "JavaScript", "Bootstrap"],
-  currentlyLearning: "Building better, responsive UIs",
-  funFact: "I fix one bug and discover two more 🐛",
-};
+```dart
+class Hanan extends Developer {
+  final now = 'Learning Mobile Development';
+  final background = ['HTML', 'CSS', 'JavaScript', 'Bootstrap'];
+  final motto = 'Still loading... but never stopping';
+}
 ```
 
-## 🛠️ My Toolbox
+## 🗺️ My Journey
+
+```mermaid
+flowchart LR
+    A([🌐 Web Basics]) --> B([🎨 Front-End Projects]) --> C([📱 Mobile Development<br/>in progress]) --> D([🚀 My First App<br/>next goal])
+    style C fill:#ff6ec4,stroke:#fff,color:#000
+```
+
+## 🧰 Toolbox
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,git,github,vscode" alt="skills" />
 </div>
 
-## 🚀 Featured Projects
+## 🚀 Projects
 
-| Project | What it does | Code |
-|---|---|---|
-| 🩸 **BloodLink** | Connects blood donors with hospitals and patients | [View](https://github.com/hanan-hegazy/BloodLink) |
-| 🌸 **Perfume Landing Page** | Responsive landing page for a perfume brand | [View](https://github.com/hanan-hegazy/perfume-website) |
+<table align="center">
+  <tr>
+    <td width="50%" align="center">
+      <h3>🩸 BloodLink</h3>
+      <p>Connecting blood donors with hospitals and patients</p>
+      <a href="https://github.com/hanan-hegazy/BloodLink">View code →</a>
+    </td>
+    <td width="50%" align="center">
+      <h3>🌸 Perfume Landing Page</h3>
+      <p>A responsive landing page for a perfume brand</p>
+      <a href="https://github.com/hanan-hegazy/perfume-website">View code →</a>
+    </td>
+  </tr>
+</table>
 
-## 🐍 My Contributions
+## 🐍 Contributions
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/hanan-hegazy/hanan-hegazy/output/snake.svg" width="100%" alt="contribution snake" />
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=120&section=footer" width="100%" alt="footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff6ec4,100:302b63&height=110&section=footer" width="100%" alt="footer" />
 </div>
